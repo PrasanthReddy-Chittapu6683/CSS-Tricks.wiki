@@ -1,4 +1,4 @@
-# Welcome to the CSS # Tricks & Tips!
+ 
 ## Display divs in a grid format with responsive easily with below CSS script
 ![image](https://github.com/PrasanthReddy-Chittapu6683/CSS-Tricks/blob/main/images/DivsGridFormat1.PNG)
 
